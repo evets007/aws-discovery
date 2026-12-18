@@ -1,0 +1,8 @@
+[project]
+name = "aws-discovery"
+version = "0.1.0"
+description = "Multi-account, multi-region AWS architecture and ISO 27001 baseline discovery script"
+requires-python = ">=3.9"
+dependencies = [
+    "boto3>=1.34.0",
+]
